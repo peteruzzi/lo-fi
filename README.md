@@ -1,6 +1,6 @@
 # lofi-design-kit
 
-The lo-fi design kit: a skill that makes low-fidelity wireframes look consistent across a team: one style contract of tokens,
+The lo-fi design kit is a skill that makes low-fidelity wireframes look consistent across a team: one style contract of tokens,
 type, components and contrast standards, handed to a design agent such as Figma Make, v0 or a plugin-API
 generator. It governs how wireframes look, not what they say.
 
