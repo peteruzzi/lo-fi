@@ -1,0 +1,279 @@
+{
+  "$description": "Generated from tokens.generic.md by scripts/check-tokens.mjs. Edit the Markdown, then run the script with --write. Values in px unless a $type says otherwise; keys never change.",
+  "aesthetic.name": {
+    "$value": "Generic low-fidelity"
+  },
+  "aesthetic.intent": {
+    "$value": "Structure-first wireframes that read as wireframes, not as product. Portable, no design system required, nothing to strip before sharing outside the organisation"
+  },
+  "aesthetic.frame.default": {
+    "$value": "mobile",
+    "$description": "device-framed, bezel on"
+  },
+  "aesthetic.placeholder.bias": {
+    "$value": "high",
+    "$description": "abstract anything that isn't the subject to placeholder blocks readily"
+  },
+  "aesthetic.component.sourcing": {
+    "$value": "none",
+    "$description": "no library to source from; assemble from primitives and describe intent"
+  },
+  "aesthetic.ink": {
+    "$value": "high-contrast near-black, denser type steps"
+  },
+  "color.bg.page": {
+    "$value": "#f5f5f5",
+    "$type": "color"
+  },
+  "color.bg.surface": {
+    "$value": "#ffffff",
+    "$type": "color"
+  },
+  "color.text.primary": {
+    "$value": "#1f2124",
+    "$type": "color",
+    "$contrast": "14.80 / 16.14"
+  },
+  "color.text.secondary": {
+    "$value": "#4a4d52",
+    "$type": "color",
+    "$contrast": "7.78 / 8.49"
+  },
+  "color.text.hint": {
+    "$value": "#5f6369",
+    "$type": "color",
+    "$contrast": "5.54 / 6.04"
+  },
+  "color.icon": {
+    "$value": "#6b6e73",
+    "$type": "color",
+    "$contrast": "4.69 / 5.12 — clears 3:1"
+  },
+  "color.border": {
+    "$value": "#e2e4e7",
+    "$type": "color",
+    "$contrast": "1.17 / 1.27 — decorative only"
+  },
+  "color.placeholder": {
+    "$value": "#c4c7cb",
+    "$type": "color",
+    "$contrast": "1.56 / 1.70 — non-text by definition"
+  },
+  "color.button.fill": {
+    "$value": "#1f2124",
+    "$type": "color",
+    "$contrast": "white label at 16.14"
+  },
+  "color.button.label": {
+    "$value": "#ffffff",
+    "$type": "color"
+  },
+  "color.focus": {
+    "$value": "#3a3d42",
+    "$type": "color",
+    "$contrast": "10.90 on surface"
+  },
+  "color.hero.fill": {
+    "$value": "#1f2124",
+    "$type": "color",
+    "$contrast": "white label at 16.14"
+  },
+  "color.hero.text.floor": {
+    "$value": "white/46",
+    "$contrast": "lowest alpha clearing 4.5:1 on the hero fill"
+  },
+  "status.neutral.fill": {
+    "$value": "#eef0f2",
+    "$type": "color"
+  },
+  "status.neutral.text": {
+    "$value": "#1f2124",
+    "$type": "color"
+  },
+  "status.subdued.fill": {
+    "$value": "#f2f2f2",
+    "$type": "color"
+  },
+  "status.subdued.text": {
+    "$value": "#4a4d52",
+    "$type": "color"
+  },
+  "status.emphasis.fill": {
+    "$value": "#e4e6e9",
+    "$type": "color"
+  },
+  "status.emphasis.text": {
+    "$value": "#1f2124",
+    "$type": "color"
+  },
+  "status.critical.fill": {
+    "$value": "#1f2124",
+    "$type": "color"
+  },
+  "status.critical.text": {
+    "$value": "#ffffff",
+    "$type": "color"
+  },
+  "font.family": {
+    "$value": "system-ui, -apple-system, \"Segoe UI\", Roboto, sans-serif",
+    "$type": "fontFamily"
+  },
+  "font.fallback": {
+    "$value": "sans-serif"
+  },
+  "font.weight.regular": {
+    "$value": 400,
+    "$type": "fontWeight"
+  },
+  "font.weight.semibold": {
+    "$value": 600,
+    "$type": "fontWeight"
+  },
+  "font.weight.optional": {
+    "$value": 500,
+    "$type": "fontWeight",
+    "$description": "third weight, sub-labels only"
+  },
+  "type.heading.xl": {
+    "$value": {
+      "size": 24,
+      "lineHeight": 32
+    },
+    "$type": "typography"
+  },
+  "type.heading.lg": {
+    "$value": {
+      "size": 20,
+      "lineHeight": 28
+    },
+    "$type": "typography"
+  },
+  "type.heading.sm": {
+    "$value": {
+      "size": 16,
+      "lineHeight": 22
+    },
+    "$type": "typography"
+  },
+  "type.body.lg": {
+    "$value": {
+      "size": 16,
+      "lineHeight": 21
+    },
+    "$type": "typography"
+  },
+  "type.body.md": {
+    "$value": {
+      "size": 14,
+      "lineHeight": 19
+    },
+    "$type": "typography"
+  },
+  "type.body.sm": {
+    "$value": {
+      "size": 12,
+      "lineHeight": 16
+    },
+    "$type": "typography"
+  },
+  "radius.button": {
+    "$value": 9999,
+    "$type": "dimension",
+    "$description": "pill"
+  },
+  "radius.card": {
+    "$value": 16,
+    "$type": "dimension"
+  },
+  "radius.input": {
+    "$value": 12,
+    "$type": "dimension"
+  },
+  "radius.banner": {
+    "$value": 12,
+    "$type": "dimension"
+  },
+  "radius.badge": {
+    "$value": 8,
+    "$type": "dimension"
+  },
+  "radius.modal": {
+    "$value": 20,
+    "$type": "dimension"
+  },
+  "radius.chip": {
+    "$value": 9999,
+    "$type": "dimension"
+  },
+  "radius.scaffold": {
+    "$value": 17,
+    "$type": "dimension",
+    "$description": "annotation containers"
+  },
+  "size.button.height": {
+    "$value": 48,
+    "$type": "dimension"
+  },
+  "border.width.default": {
+    "$value": 1,
+    "$type": "dimension"
+  },
+  "border.width.focus": {
+    "$value": 3,
+    "$type": "dimension"
+  },
+  "opacity.external": {
+    "$value": "40%"
+  },
+  "space.scale": {
+    "$value": [
+      0,
+      2,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24
+    ],
+    "$type": "scale",
+    "$description": "4px base"
+  },
+  "icon.scale": {
+    "$value": [
+      12,
+      16,
+      20,
+      24,
+      32,
+      48
+    ],
+    "$type": "scale"
+  },
+  "frame.mobile.width": {
+    "$value": 375,
+    "$type": "dimension"
+  },
+  "frame.mobile.height": {
+    "$value": 812,
+    "$type": "dimension"
+  },
+  "frame.mobile.chrome": {
+    "$value": "device bezel, status bar, URL chip"
+  },
+  "frame.browser.width": {
+    "$value": 360,
+    "$type": "dimension"
+  },
+  "frame.browser.height": {
+    "$value": 800,
+    "$type": "dimension"
+  },
+  "frame.browser.chrome": {
+    "$value": "flat rect, URL chip, no bezel"
+  },
+  "frame.desktop.width": {
+    "$value": 1440,
+    "$type": "dimension"
+  }
+}

@@ -16,7 +16,7 @@ That is the only slot. If more than one map is installed, the skill asks which a
 
 ## To unbind
 
-Delete every `tokens.*.md` except `tokens.generic.md`. Nothing else changes. The skill runs standalone on neutral defaults with no residue of the previous binding.
+Delete every `tokens.*.md` except `tokens.generic.md`, and the `tokens.*.json` twin of each one you delete. Nothing else changes. The skill runs standalone on neutral defaults with no residue of the previous binding.
 
 Verify with:
 
@@ -28,11 +28,27 @@ Only `tokens.generic.md` should appear, and only for its own neutral hex values.
 
 ## To bind to your design system
 
-Copy `tokens.generic.md` to `tokens.<system>.md` and replace the values. Three rules:
+Copy `tokens.generic.md` to `tokens.<system>.md` and replace the values. Then generate the machine-readable twin (see below). Three rules:
 
 1. **Never rename a key.** `SKILL.md` references keys by name; a rename breaks the skill rather than restyling it.
 2. **Provide every key.** Both maps must stay at full parity. A missing key resolves to nothing and the failure surfaces as a silently unstyled element.
 3. **Prefer your system's semantic tokens over raw values.** Semantic tokens usually encode accessibility floors already, so contrast compliance comes free. Hand-rolled grey ramps are where contrast failures come from — one built for this exact purpose failed five of ten text tokens.
+
+### The JSON twin
+
+Each map has a `tokens.<system>.json` next to it, so tools can read the values without parsing
+Markdown: the Figma variables importer in `hifi-prototype-workflow` and the lofi-prototype-harness
+checks both do. The skill never loads it. The Markdown is the only file anyone edits; the JSON is
+generated from it:
+
+```
+node scripts/check-tokens.mjs --write              # regenerate every twin
+node scripts/check-tokens.mjs                      # fail if a twin differs from its Markdown
+node scripts/check-tokens.mjs --file path/to/tokens.<system>.md [--write]   # one map, e.g. a bound system's
+```
+
+Tokens keep their key as the name and carry `$value` and, where useful, `$type`, `$description` and
+`$contrast`, in the W3C design-token shape. CI runs the check, so a map and its twin cannot drift.
 
 ### Required keys
 
